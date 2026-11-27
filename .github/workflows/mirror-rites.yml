@@ -1,0 +1,43 @@
+name: Publish bronze rites editions
+on:
+  push:
+    paths:
+      - scripts/rites-original-files.txt
+      - scripts/rites-experience-files.txt
+      - scripts/mirror-rites.mjs
+      - .github/workflows/mirror-rites.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Copy both editions into the repository
+        run: node scripts/mirror-rites.mjs
+      - name: Commit independent GitHub copies
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add rites-original rites-experience
+          git diff --cached --quiet || (git commit -m "Publish bronze rites editions" && git push)
+      - uses: actions/configure-pages@v5
+      - name: Assemble existing site and editions
+        run: |
+          mkdir site
+          cp index.html .nojekyll site/
+          cp -r assets b rites-original rites-experience site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
