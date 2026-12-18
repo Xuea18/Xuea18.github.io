@@ -20,7 +20,7 @@ a{color:var(--gold);font-size:13px;text-underline-offset:4px}
 .halltitle{position:absolute;left:50%;transform:translateX(-50%);text-align:center;gap:16px}.halltitle .circle{background:none;border-color:transparent;color:var(--gold)}.halltitle h2{letter-spacing:.12em}
 #scene{position:relative;min-height:0;isolation:isolate;background:#1b1b38;container-type:size}
 .backdrop,.glow,.motes,#guests{position:absolute;inset:0;pointer-events:none}
-.backdrop,.panorama,.roomMini,#talkStage:before,.night .content:before{background:#1f2d44 url("assets/hall.png") center 45%/cover no-repeat}
+.backdrop,.panorama,.roomMini,#talkStage:before,.night .content:before{background:#1f2d44 url("assets/hall.webp") center 45%/cover no-repeat}
 .backdrop{background-size:max(100%,165cqh) auto;background-position:center 36%;z-index:-3}
 #museum{--tint:#ffd394}
 .glow{z-index:-2;background:linear-gradient(180deg,#070e2221 0%,transparent 40%,#0b11273d 61%,#080f29e6),radial-gradient(ellipse,transparent 45%,#03081f55)}
@@ -38,7 +38,7 @@ a{color:var(--gold);font-size:13px;text-underline-offset:4px}
 .piece .stand{width:91%}.piece span{position:absolute;top:100%;font-size:clamp(12px,2.6cqh,19px);letter-spacing:.04em;line-height:1.45;white-space:nowrap;color:#fff3d7;text-shadow:1px 2px 4px #000,-1px 0 3px #000;background:#0d102998;border-radius:8px;padding:1px 8px}
 .editing .piece{cursor:grab}.editing .piece.selected{outline:2px dashed #ffee98;outline-offset:2px;z-index:119!important}.editing .piece.selected:active{cursor:grabbing}
 .art{display:inline-block;flex:none;background-position:center;background-repeat:no-repeat;background-size:contain;width:88px;aspect-ratio:1;filter:drop-shadow(0 4px 5px #090b1899)}
-.a0{background-image:url("assets/display0.png")}.a1{background-image:url("assets/display1.png")}.a2{background-image:url("assets/display2.png")}.a3{background-image:url("assets/display3.png")}.a4{background-image:url("assets/display4.png")}.a5{background-image:url("assets/display5.png")}
+.a0{background-image:url("assets/display0.webp")}.a1{background-image:url("assets/display1.webp")}.a2{background-image:url("assets/display2.webp")}.a3{background-image:url("assets/display3.webp")}.a4{background-image:url("assets/display4.webp")}.a5{background-image:url("assets/display5.webp")}
 #guide{position:absolute;bottom:1.5%;width:100%;font-family:var(--song);font-size:clamp(13px,2.7cqh,19px);display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.08em;text-shadow:0 1px 5px black;pointer-events:none}
 #guide:before,#guide:after{content:"";width:7%;height:1px;background:linear-gradient(90deg,transparent,#dfb272)}#guide:after{transform:rotate(180deg)}
 .menu{width:min(90%,980px);justify-content:space-evenly;font-size:clamp(16px,1.5vw,21px)}
@@ -558,7 +558,7 @@ dialog[open]{animation:show .19s ease-out}
 }
 
 
-.singleBell{position:relative;aspect-ratio:1;max-width:100%;margin:auto;background:url("assets/display6.png") no-repeat center / contain;container-type:size}
+.singleBell{position:relative;aspect-ratio:1;max-width:100%;margin:auto;background:url("assets/display6.webp") no-repeat center / contain;container-type:size}
 
 
 .strike{width:clamp(21px,16cqmin,30px);height:auto;aspect-ratio:1;position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);padding:0;border:none;background:none!important}
@@ -838,8 +838,8 @@ dialog[open]{animation:show .19s ease-out}
 @media(max-width:360px){.halltitle h2{font-size:22px}.halltitle{gap:6px}.stats>span{font-size:12px}}
 
 /* 两个专厅沿用东湖序厅的 #floor、.arc、.piece、.stand 与展签。 */
-.hall1 .backdrop,.roomMini.light1,.panorama.light1{background-image:url("assets/chu.png")}
-.hall2 .backdrop,.roomMini.light2,.panorama.light2{background-image:url("assets/liang.png")}
+.hall1 .backdrop,.roomMini.light1,.panorama.light1{background-image:url("assets/chu.webp")}
+.hall2 .backdrop,.roomMini.light2,.panorama.light2{background-image:url("assets/liang.webp")}
 :is(.hall1,.hall2) .backdrop,.roomMini:is(.light1,.light2),.panorama:is(.light1,.light2){filter:none}
 :is(.hall1,.hall2) .backdrop{background-size:100% 100%;background-position:center top}
 :is(.hall1,.hall2) .glow{background:linear-gradient(#100e16a1,transparent 22%,#0c101520 41%,#0d15238c 73%,#081327ed),radial-gradient(ellipse,transparent 32%,#180f1c55)}
@@ -849,9 +849,9 @@ dialog[open]{animation:show .19s ease-out}
 #wingBar .muralLink:before{content:"◇";font-size:14px}
 #wingBar button:hover{background:#744127}
 .art.exhibitArt{background-size:200% 200%;background-position:0 0;aspect-ratio:1;display:inline-block;background-repeat:no-repeat}
-.art.sheetlac{background-image:url("assets/lacquers.png")}
-.art.sheettre{background-image:url("assets/treasures.png")}
-.art.sheetmix{background-image:url("assets/regional.png")}
+.art.sheetlac{background-image:url("assets/lacquers.webp")}
+.art.sheettre{background-image:url("assets/treasures.webp")}
+.art.sheetmix{background-image:url("assets/regional.webp")}
 .art.cell1{background-position:100% 0}
 .art.cell2{background-position:0 100%}
 .art.cell3{background-position:100% 100%}
@@ -919,7 +919,7 @@ dialog[open]{animation:show .19s ease-out}
 
 
 /* 守馆 · 八只器灵 */
-.sprites0{background-image:url("assets/spiritsA.png")}.sprites1{background-image:url("assets/spiritsB.png")}
+.sprites0{background-image:url("assets/spiritsA.webp")}.sprites1{background-image:url("assets/spiritsB.webp")}
 .quadrant0{background-position:0 0}.quadrant1{background-position:100% 0}.quadrant2{background-position:0 100%}.quadrant3{background-position:100% 100%}
 .night .inkArena .spiritArt{display:block;position:relative;width:min(102%,calc(91cqh - 65px));height:auto;aspect-ratio:1;max-height:none;flex:none;isolation:isolate}
 .spiritArt .wisp{display:block;width:100%;height:100%;background-size:200% 200%;background-repeat:no-repeat}
@@ -942,7 +942,7 @@ dialog[open]{animation:show .19s ease-out}
 
 
 /* 游客与实时问答 */
-.guestPic{display:block;flex:none;width:100%;aspect-ratio:1;background-image:url("assets/guests.png");background-size:200% 200%;background-repeat:no-repeat;filter:drop-shadow(0 4px 5px #060e19a1)}
+.guestPic{display:block;flex:none;width:100%;aspect-ratio:1;background-image:url("assets/guests.webp");background-size:200% 200%;background-repeat:no-repeat;filter:drop-shadow(0 4px 5px #060e19a1)}
 .patron{position:absolute;transform:translateX(-50%);width:min(13.7cqw,16cqh);padding:0;background:none!important;border:none;border-radius:16px;animation:arrival .8s ease-out var(--lag) backwards}
 .patron .guestPic{animation:sightsee 3.1s ease-in-out var(--lag) infinite alternate}
 .passing{width:min(11cqw,12cqh);opacity:.84}
@@ -1106,7 +1106,7 @@ dialog[open]{animation:show .19s ease-out}
 }
 @media(max-width:500px) and (orientation:landscape){.curatorTools button .icon,.lampButtons .gold .icon{display:none}.lightOptions button{padding:4px}.lightOptions{gap:1px}}
 /* 四个游客服务位置。展品较多时把设施移到前沿，避免覆盖展签。 */
-.kitArt{display:block;background:url("assets/fixtures.png") 0 0/200% 200% no-repeat;aspect-ratio:1;flex:none;filter:drop-shadow(0 4px 3px #06091588)}
+.kitArt{display:block;background:url("assets/fixtures.webp") 0 0/200% 200% no-repeat;aspect-ratio:1;flex:none;filter:drop-shadow(0 4px 3px #06091588)}
 .kit1{background-position:100% 0}.kit2{background-position:0 100%}.kit3{background-position:100% 100%}
 .product .kitArt{height:100%;margin:auto}
 #fitments{position:absolute;bottom:6%;left:3%;width:94%;display:flex;justify-content:space-between;pointer-events:none;z-index:128;align-items:end}
